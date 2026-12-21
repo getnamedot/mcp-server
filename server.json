@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.getnamedot/mcp-server",
+  "title": "GetNameDot",
+  "description": "Domain search, name ideas, prices for 600+ extensions, cart links and DNS management.",
+  "websiteUrl": "https://getnamedot.com/mcp-server",
+  "repository": {
+    "url": "https://github.com/getnamedot/mcp-server",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://getnamedot.com/mcp",
+      "headers": [
+        {
+          "name": "X-API-Key",
+          "description": "Optional. Free key for more checks; account or purchase keys unlock domain management and agent purchases.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
